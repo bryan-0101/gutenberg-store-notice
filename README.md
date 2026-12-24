@@ -14,7 +14,7 @@ A store editor can publish shipping updates, delivery information or promotional
 
 ## Installation
 
-1. Download the repository ZIP and extract the contents into `wp-content/plugins/gutenberg-store-notice`.
+1. Download the repository ZIP and upload it via Plugins > Add Plugin > Upload Plugin, or extract it into `wp-content/plugins/gutenberg-store-notice`.
 2. Activate **Gutenberg Store Notice** in Plugins (WordPress 6.3+, PHP 7.4+).
 3. Open a page or post in the block editor and insert **Store Notice**.
 4. Edit its heading, message and style in the block sidebar.
@@ -30,15 +30,17 @@ A store editor can publish shipping updates, delivery information or promotional
 
 ## Validation
 
-JavaScript syntax and JSON parsing were checked locally during development. WordPress installation and browser-based Gutenberg testing remain to be performed before claiming runtime compatibility.
+JavaScript syntax and JSON parsing were checked locally during development. Manual browser-based testing on a WP Engine test installation running WordPress 7.2 was completed on December 24, 2026, using the repository ZIP at commit `8158e86`.
 
-Suggested manual test checklist:
+- [x] Installed and activated successfully using the WordPress plugin uploader.
+- [x] Found and inserted the custom block in Gutenberg; edited both text fields.
+- [x] Verified the default Information style and switched to Success and Warning; the editor applied the matching style classes.
+- [x] Saved a draft and reloaded the editor; the text and Warning style persisted with no visible block validation warning.
+- [x] Verified the draft front-end preview, semantic HTML, and applied Warning styling.
+- [x] Checked text wrapping in Gutenberg's 479px mobile viewport; no horizontal overflow in the notice.
+- [x] Confirmed HTML-like input was escaped and displayed as literal text in the saved front-end markup.
 
-- Insert the block and change both text fields and each style.
-- Save, reload the editor and verify that the values persist and no block validation warning appears.
-- Confirm that the published page matches the editor preview.
-- Test long messages, narrow screens and keyboard navigation.
-- Confirm that HTML-like input renders as text, not executable markup.
+Scope: this is a manual smoke test on one installation, not a comprehensive compatibility or accessibility audit. Full keyboard navigation, additional browser/device sizes, other WordPress/PHP versions and published-page testing remain unverified.
 
 ## Design notes
 
