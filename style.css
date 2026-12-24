@@ -1,0 +1,24 @@
+.wp-block-portfolio-store-notice {
+    --notice-bg: #eef6ff;
+    --notice-fg: #17395c;
+    --notice-accent: #2563a5;
+    box-sizing: border-box;
+    padding: 1rem 1.25rem;
+    border-inline-start: 4px solid var(--notice-accent);
+    border-radius: 0.25rem;
+    background: var(--notice-bg);
+    color: var(--notice-fg);
+    overflow-wrap: anywhere;
+}
+.wp-block-portfolio-store-notice.store-notice--success {
+    --notice-bg: #eaf8ef;
+    --notice-fg: #15462a;
+    --notice-accent: #27814a;
+}
+.wp-block-portfolio-store-notice.store-notice--warning {
+    --notice-bg: #fff4dd;
+    --notice-fg: #603d07;
+    --notice-accent: #b16a0c;
+}
+.wp-block-portfolio-store-notice .store-notice__heading { margin: 0 0 0.25rem; }
+.wp-block-portfolio-store-notice .store-notice__message { margin: 0; white-space: pre-line; }
