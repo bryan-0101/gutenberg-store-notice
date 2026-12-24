@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "portfolio/store-notice",
+  "title": "Store Notice",
+  "category": "design",
+  "icon": "megaphone",
+  "description": "Display shipping, delivery or promotional information.",
+  "textdomain": "gutenberg-store-notice",
+  "attributes": {
+    "heading": { "type": "string", "default": "Shipping update" },
+    "message": { "type": "string", "default": "Orders are processed within two business days." },
+    "tone": { "type": "string", "default": "info", "enum": ["info", "success", "warning"] }
+  },
+  "supports": { "html": false, "anchor": true },
+  "editorScript": "file:./editor.js",
+  "style": "file:./style.css"
+}
